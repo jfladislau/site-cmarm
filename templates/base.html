@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Área restrita{% endblock %} — Acervo dos Mecânicos de Armamento</title>
+  <meta name="theme-color" content="#061a3a">
+  <link rel="icon" href="{{ url_for('static', filename='img/emblema.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container topo-interno">
+      <a class="marca" href="{{ url_for('index') }}">
+        <img src="{{ url_for('static', filename='img/emblema.svg') }}" alt="" width="42" height="42">
+        <span class="marca-texto">
+          <strong>Acervo dos Mecânicos de Armamento</strong>
+          <small>Área restrita</small>
+        </span>
+      </a>
+
+      {% if g.user %}
+      <form class="form-sair" action="{{ url_for('logout') }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="btn btn-contorno" type="submit">Sair</button>
+      </form>
+      {% endif %}
+    </div>
+  </header>
+
+  <main id="conteudo" class="conteudo">
+    <div class="container">
+      {% with mensagens = get_flashed_messages(with_categories=true) %}
+        {% if mensagens %}
+        <div class="avisos" role="status">
+          {% for categoria, mensagem in mensagens %}
+          <p class="aviso aviso-{{ categoria }}">{{ mensagem }}</p>
+          {% endfor %}
+        </div>
+        {% endif %}
+      {% endwith %}
+
+      {% block conteudo %}{% endblock %}
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>© {{ ano }} Acervo dos Mecânicos de Armamento · Ambiente de acesso restrito</p>
+    </div>
+  </footer>
+</body>
+</html>

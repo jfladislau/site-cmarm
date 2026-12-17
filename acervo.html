@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acervo técnico — ACERVO DOS MECÂNICOS DE ARMAMENTO</title>
+  <meta name="description" content="Consulte e baixe manuais, apostilas, procedimentos, normas, catálogos, diagramas e tabelas técnicas sobre armamento leve.">
+  <meta name="theme-color" content="#061a3a">
+  <link rel="icon" href="assets/img/emblema.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Acervo dos Mecânicos de Armamento — início">
+        <img src="assets/img/emblema.svg" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Acervo dos Mecânicos<br>de Armamento</span>
+          <span class="brand-sub">Repositório técnico</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="acervo.html" aria-current="page">Acervo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Trilha de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Acervo</span>
+        </nav>
+        <h1>Acervo técnico</h1>
+        <p>Manuais, apostilas, procedimentos, normas, catálogos, diagramas e tabelas organizados para consulta rápida. Use a busca e os filtros para encontrar o material que precisa.</p>
+      </div>
+    </section>
+
+    <div class="acervo-main">
+      <div class="container">
+        <div class="toolbar-wrap">
+          <div class="toolbar">
+            <div class="toolbar-top">
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m20 20-3.5-3.5"></path>
+                </svg>
+                <label class="sr-only" for="busca-acervo">Buscar no acervo</label>
+                <input id="busca-acervo" type="search" placeholder="Buscar por título, assunto ou palavra-chave…" autocomplete="off" data-busca>
+              </div>
+              <p class="resultado" id="resultado" aria-live="polite">12 documentos encontrados</p>
+            </div>
+
+            <div class="chips" role="group" aria-label="Filtrar por categoria">
+              <button class="chip is-active" type="button" data-filtro="todos" aria-pressed="true">Todos <span>12</span></button>
+              <button class="chip" type="button" data-filtro="manuais" aria-pressed="false">Manuais <span>2</span></button>
+              <button class="chip" type="button" data-filtro="apostilas" aria-pressed="false">Apostilas <span>2</span></button>
+              <button class="chip" type="button" data-filtro="procedimentos" aria-pressed="false">Procedimentos <span>2</span></button>
+              <button class="chip" type="button" data-filtro="normas" aria-pressed="false">Normas <span>2</span></button>
+              <button class="chip" type="button" data-filtro="catalogos" aria-pressed="false">Catálogos <span>2</span></button>
+              <button class="chip" type="button" data-filtro="diagramas-tabelas" aria-pressed="false">Diagramas e tabelas <span>2</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="doc-grid" data-acervo>
+          <article class="card doc-card" data-categoria="procedimentos">
+            <div class="doc-top">
+              <span class="badge badge-procedimento">Procedimento</span>
+              <span class="doc-ano">2024</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">POP-12 — Limpeza e Lubrificação de Armamento</a></h3>
+            <p>Sequência padronizada de limpeza, lubrificação e inspeção após o uso.</p>
+            <ul class="doc-tags">
+              <li>Limpeza</li>
+              <li>Conservação</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 980 KB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="normas">
+            <div class="doc-top">
+              <span class="badge badge-norma">Norma</span>
+              <span class="doc-ano">2024</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Normas de Segurança em Estande de Tiro</a></h3>
+            <p>Diretrizes de conduta, sinalização e segurança em estandes de tiro.</p>
+            <ul class="doc-tags">
+              <li>Segurança</li>
+              <li>Estande</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 640 KB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="procedimentos">
+            <div class="doc-top">
+              <span class="badge badge-procedimento">Procedimento</span>
+              <span class="doc-ano">2024</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">POP-07 — Desmontagem e Montagem da Pistola .40</a></h3>
+            <p>Sequência de desmontagem de campo, inspeção e remontagem da pistola.</p>
+            <ul class="doc-tags">
+              <li>Pistola</li>
+              <li>POP</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 1,2 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="manuais">
+            <div class="doc-top">
+              <span class="badge badge-manual">Manual</span>
+              <span class="doc-ano">2023</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Manual de Manutenção — Fuzil IA2 5,56 mm</a></h3>
+            <p>Procedimentos de desmontagem, inspeção, lubrificação e montagem do fuzil.</p>
+            <ul class="doc-tags">
+              <li>Fuzil</li>
+              <li>IA2</li>
+              <li>Manutenção</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 8,4 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="manuais">
+            <div class="doc-top">
+              <span class="badge badge-manual">Manual</span>
+              <span class="doc-ano">2023</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Manual de Manutenção — Pistola Beretta APX</a></h3>
+            <p>Operação, manutenção preventiva e substituição de componentes da pistola.</p>
+            <ul class="doc-tags">
+              <li>Pistola</li>
+              <li>APX</li>
+              <li>Manutenção</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 6,7 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="diagramas-tabelas">
+            <div class="doc-top">
+              <span class="badge badge-diagrama">Tabela</span>
+              <span class="doc-ano">2023</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Tabela de Dados Técnicos — Armamento Leve</a></h3>
+            <p>Comparativo de calibres, pesos, cadências e alcances de armamento leve.</p>
+            <ul class="doc-tags">
+              <li>Dados</li>
+              <li>Comparativo</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 410 KB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="apostilas">
+            <div class="doc-top">
+              <span class="badge badge-apostila">Apostila</span>
+              <span class="doc-ano">2022</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Apostila de Balística Interna</a></h3>
+            <p>Fundamentos de pressão, queima do propelente e comportamento do projétil no cano.</p>
+            <ul class="doc-tags">
+              <li>Balística</li>
+              <li>Munição</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 3,1 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="apostilas">
+            <div class="doc-top">
+              <span class="badge badge-apostila">Apostila</span>
+              <span class="doc-ano">2022</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Apostila de Mecânica de Armamento</a></h3>
+            <p>Princípios de funcionamento, sistemas de disparo e ciclos de funcionamento.</p>
+            <ul class="doc-tags">
+              <li>Mecânica</li>
+              <li>Sistemas</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 5,3 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="catalogos">
+            <div class="doc-top">
+              <span class="badge badge-catalogo">Catálogo</span>
+              <span class="doc-ano">2021</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Catálogo de Peças — Metralhadora MAG 7,62 mm</a></h3>
+            <p>Nomenclatura, numeração e vistas de conjuntos da metralhadora.</p>
+            <ul class="doc-tags">
+              <li>MAG</li>
+              <li>Peças</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 12,6 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="normas">
+            <div class="doc-top">
+              <span class="badge badge-norma">Norma</span>
+              <span class="doc-ano">2021</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Norma de Acondicionamento e Transporte de Munição</a></h3>
+            <p>Requisitos de embalagem, identificação, guarda e transporte de munição.</p>
+            <ul class="doc-tags">
+              <li>Munição</li>
+              <li>Transporte</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 1,5 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="diagramas-tabelas">
+            <div class="doc-top">
+              <span class="badge badge-diagrama">Diagrama</span>
+              <span class="doc-ano">2020</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Diagrama Explodido — Fuzil M4A1</a></h3>
+            <p>Vista explodida com identificação dos principais conjuntos do fuzil.</p>
+            <ul class="doc-tags">
+              <li>M4A1</li>
+              <li>Diagrama</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 2,8 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+
+          <article class="card doc-card" data-categoria="catalogos">
+            <div class="doc-top">
+              <span class="badge badge-catalogo">Catálogo</span>
+              <span class="doc-ano">2019</span>
+            </div>
+            <h3><a href="acervo/exemplo-documento.pdf">Catálogo de Peças — Fuzil HK G3</a></h3>
+            <p>Lista de peças, conjuntos e códigos de referência do fuzil.</p>
+            <ul class="doc-tags">
+              <li>G3</li>
+              <li>Peças</li>
+            </ul>
+            <div class="doc-foot">
+              <span>PDF · 9,2 MB</span>
+              <a class="btn btn-small" href="acervo/exemplo-documento.pdf" download>Baixar</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty" id="vazio" hidden>
+          <h2>Nenhum documento encontrado</h2>
+          <p>Tente outro termo de busca ou selecione uma categoria diferente.</p>
+          <button class="btn" type="button" data-limpar>Limpar filtros</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/emblema.svg" alt="" width="46" height="46">
+        <div>
+          <strong>Acervo dos Mecânicos<br>de Armamento</strong>
+          <p>Repositório técnico independente dedicado à preservação e à difusão de conhecimento sobre mecânica de armamento.</p>
+        </div>
+      </div>
+
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="acervo.html">Acervo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Categorias</h3>
+        <ul>
+          <li><a href="acervo.html?categoria=manuais">Manuais técnicos</a></li>
+          <li><a href="acervo.html?categoria=apostilas">Apostilas e estudos</a></li>
+          <li><a href="acervo.html?categoria=procedimentos">Procedimentos</a></li>
+          <li><a href="acervo.html?categoria=normas">Normas e legislação</a></li>
+          <li><a href="acervo.html?categoria=catalogos">Catálogos e peças</a></li>
+          <li><a href="acervo.html?categoria=diagramas-tabelas">Diagramas e tabelas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:acervo@exemplo.com">acervo@exemplo.com</a></li>
+          <li><a href="contato.html">Enviar material</a></li>
+          <li><a href="contato.html">Reportar correção</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-ano>2026</span> Acervo dos Mecânicos de Armamento. Conteúdo de uso técnico e educacional.</p>
+      <p>Site estático · HTML e CSS</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

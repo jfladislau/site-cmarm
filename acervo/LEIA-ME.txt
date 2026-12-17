@@ -1,0 +1,18 @@
+COMO PUBLICAR DOCUMENTOS NESTA PASTA
+===================================
+
+1. Copie o arquivo PDF para esta pasta (acervo/).
+2. Use nomes simples, sem espaços e sem acentos.
+   Exemplo: manual-ia2.pdf
+3. Em acervo.html, localize um cartão <article class="card doc-card">,
+   duplique o bloco e atualize:
+   - data-categoria;
+   - título, descrição, ano, tags e tamanho;
+   - o href dos links de download.
+4. Se quiser destacar o documento na página inicial, edite index.html.
+5. Confira as contagens de documentos na página inicial.
+
+O arquivo exemplo-documento.pdf é apenas uma demonstração e pode ser
+substituído ou removido depois que os documentos reais forem publicados.
+
+Consulte o README.md na raiz do projeto para instruções completas.

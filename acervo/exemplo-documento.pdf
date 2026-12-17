@@ -1,0 +1,87 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 825 >>
+stream
+BT
+72 770 Td
+/F2 22 Tf
+(ACERVO DOS MECANICOS DE ARMAMENTO) Tj
+0 -22 Td
+/F1 12 Tf
+(DOCUMENTO DE EXEMPLO) Tj
+0 -22 Td
+/F1 11 Tf
+() Tj
+0 -22 Td
+/F1 11 Tf
+(Este arquivo e apenas uma demonstracao.) Tj
+0 -22 Td
+/F1 11 Tf
+(Substitua-o pelos documentos reais do acervo.) Tj
+0 -22 Td
+/F1 11 Tf
+() Tj
+0 -22 Td
+/F2 12 Tf
+(Como publicar um documento) Tj
+0 -22 Td
+/F1 11 Tf
+(1. Coloque o arquivo PDF na pasta /acervo.) Tj
+0 -22 Td
+/F1 11 Tf
+(2. Edite os cartoes de documento em acervo.html.) Tj
+0 -22 Td
+/F1 11 Tf
+(3. Atualize os links de download dos cartoes.) Tj
+0 -22 Td
+/F1 11 Tf
+(4. Ajuste os destaques em index.html, se necessario.) Tj
+0 -22 Td
+/F1 11 Tf
+() Tj
+0 -22 Td
+/F1 11 Tf
+(Consulte o README.md para as instrucoes completas.) Tj
+0 -22 Td
+/F1 9 Tf
+() Tj
+0 -22 Td
+/F1 9 Tf
+(Site estatico - HTML e CSS - dezembro de 2026) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Title (Acervo dos Mecanicos de Armamento - Documento de exemplo) /Producer (Acervo CMARM) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+0000001331 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+1443
+%%EOF

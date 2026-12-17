@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block titulo %}Entrar{% endblock %}
+
+{% block conteudo %}
+<section class="cartao-auth" aria-labelledby="titulo-login">
+  <p class="kicker">Acesso restrito</p>
+  <h1 id="titulo-login">Entrar no sistema</h1>
+  <p class="subtitulo">Informe suas credenciais para acessar a área protegida.</p>
+
+  <form class="form-auth" action="{{ url_for('login') }}" method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    {% if next_url %}
+    <input type="hidden" name="next" value="{{ next_url }}">
+    {% endif %}
+
+    <div class="campo">
+      <label for="username">Usuário</label>
+      <input id="username" name="username" type="text" value="{{ username }}" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="80" required autofocus>
+    </div>
+
+    <div class="campo">
+      <label for="password">Senha</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" maxlength="200" required>
+    </div>
+
+    <button class="btn btn-bloco" type="submit">Entrar</button>
+  </form>
+
+  <p class="nota">Não há cadastro público. As contas são criadas pelo administrador do sistema.</p>
+</section>
+{% endblock %}

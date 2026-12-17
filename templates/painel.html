@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block titulo %}Painel{% endblock %}
+
+{% block conteudo %}
+<section class="painel" aria-labelledby="titulo-painel">
+  <p class="kicker">Área protegida</p>
+  <h1 id="titulo-painel">Olá, {{ g.user['username'] }}.</h1>
+  <p class="subtitulo">Você está autenticado e esta página exige login. Use o botão abaixo para encerrar a sessão com segurança.</p>
+
+  <div class="grade-info">
+    <article class="info-card">
+      <span class="info-rotulo">Sessão</span>
+      <strong>Ativa</strong>
+      <p>Cookie HttpOnly e SameSite=Lax{% if config['SESSION_COOKIE_SECURE'] %} com a flag Secure (HTTPS){% endif %}.</p>
+    </article>
+
+    <article class="info-card">
+      <span class="info-rotulo">Proteções</span>
+      <strong>CSRF e limite</strong>
+      <p>Formulários protegidos por token CSRF e limite de tentativas de login por usuário e IP.</p>
+    </article>
+
+    <article class="info-card">
+      <span class="info-rotulo">Conta</span>
+      <strong>{{ g.user['username'] }}</strong>
+      <p>Criada em {{ g.user['created_at'] }} (UTC) e armazenada com senha em hash.</p>
+    </article>
+  </div>
+
+  <form class="form-logout" action="{{ url_for('logout') }}" method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="btn" type="submit">Encerrar sessão</button>
+  </form>
+</section>
+{% endblock %}

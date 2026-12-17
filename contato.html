@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato — ACERVO DOS MECÂNICOS DE ARMAMENTO</title>
+  <meta name="description" content="Envie materiais, correções e sugestões para o Acervo dos Mecânicos de Armamento.">
+  <meta name="theme-color" content="#061a3a">
+  <link rel="icon" href="assets/img/emblema.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Acervo dos Mecânicos de Armamento — início">
+        <img src="assets/img/emblema.svg" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Acervo dos Mecânicos<br>de Armamento</span>
+          <span class="brand-sub">Repositório técnico</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="acervo.html">Acervo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Trilha de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contato</span>
+        </nav>
+        <h1>Fale com o acervo</h1>
+        <p>Tem um material para compartilhar, encontrou um erro ou quer sugerir uma melhoria? Use os canais abaixo ou envie uma mensagem pelo formulário.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="info-list">
+          <div class="info-item">
+            <h2>Contribuir com material</h2>
+            <p>Envie manuais, apostilas, procedimentos, catálogos ou diagramas. Informe a origem do documento e, quando aplicável, a autorização de publicação.</p>
+          </div>
+
+          <div class="info-item">
+            <h2>Correções e sugestões</h2>
+            <p>Encontrou um link quebrado, informação desatualizada ou erro de catalogação? Avise a equipe para que a correção seja feita.</p>
+          </div>
+
+          <div class="info-item">
+            <h2>Direitos e remoção</h2>
+            <p>Se você é detentor de direitos sobre algum material publicado, entre em contato para análise e remoção, se necessário.</p>
+          </div>
+
+          <div class="info-item">
+            <h2>E-mail</h2>
+            <p><a href="mailto:acervo@exemplo.com">acervo@exemplo.com</a><br>
+            Para contribuições, correções e dúvidas sobre o projeto.</p>
+          </div>
+        </div>
+
+        <form class="contact-form" action="mailto:acervo@exemplo.com" method="post" enctype="text/plain" data-form-contato data-email="acervo@exemplo.com">
+          <h2>Envie uma mensagem</h2>
+          <p>Preencha os campos abaixo. O botão abre seu aplicativo de e-mail com a mensagem já formatada.</p>
+
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option value="Contribuição de material">Contribuição de material</option>
+              <option value="Correção">Correção</option>
+              <option value="Sugestão">Sugestão</option>
+              <option value="Direitos e remoção">Direitos e remoção</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required placeholder="Descreva o material, a origem ou a correção sugerida…"></textarea>
+          </div>
+
+          <button class="btn" type="submit">Preparar e-mail</button>
+
+          <p class="form-note">Este site é estático e não possui servidor próprio. Se o aplicativo de e-mail não abrir, escreva diretamente para <a href="mailto:acervo@exemplo.com">acervo@exemplo.com</a>.</p>
+
+          <p class="form-aviso" data-aviso-form hidden>Seu aplicativo de e-mail foi aberto com a mensagem preenchida. Se ele não aparecer, envie o texto diretamente para acervo@exemplo.com.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/emblema.svg" alt="" width="46" height="46">
+        <div>
+          <strong>Acervo dos Mecânicos<br>de Armamento</strong>
+          <p>Repositório técnico independente dedicado à preservação e à difusão de conhecimento sobre mecânica de armamento.</p>
+        </div>
+      </div>
+
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="acervo.html">Acervo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Categorias</h3>
+        <ul>
+          <li><a href="acervo.html?categoria=manuais">Manuais técnicos</a></li>
+          <li><a href="acervo.html?categoria=apostilas">Apostilas e estudos</a></li>
+          <li><a href="acervo.html?categoria=procedimentos">Procedimentos</a></li>
+          <li><a href="acervo.html?categoria=normas">Normas e legislação</a></li>
+          <li><a href="acervo.html?categoria=catalogos">Catálogos e peças</a></li>
+          <li><a href="acervo.html?categoria=diagramas-tabelas">Diagramas e tabelas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:acervo@exemplo.com">acervo@exemplo.com</a></li>
+          <li><a href="contato.html">Enviar material</a></li>
+          <li><a href="contato.html">Reportar correção</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-ano>2026</span> Acervo dos Mecânicos de Armamento. Conteúdo de uso técnico e educacional.</p>
+      <p>Site estático · HTML e CSS</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
